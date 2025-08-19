@@ -3,7 +3,7 @@
 namespace Toast\Favicon;
 
 use SilverStripe\Core\Extension;
-use SilverStripe\View\ArrayData;
+use SilverStripe\Model\ArrayData;
 use SilverStripe\SiteConfig\SiteConfig;
 
 class ContentControllerExtension extends Extension
